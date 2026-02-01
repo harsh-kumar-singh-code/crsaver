@@ -1,38 +1,75 @@
+/* Dark Theme Base */
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, sans-serif;
+  background-color: #0f172a; /* Deep Dark Blue/Black */
+  color: #f1f5f9; /* Light Gray Text */
+}
+
 .App {
-  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Glassmorphism Card Effect */
+.card {
+  background: #1e293b; /* Darker Slate */
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #334155;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+  margin-bottom: 25px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* Modern Inputs for Dark Mode */
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
   color: white;
+  font-size: 16px;
+  outline: none;
 }
 
-.App-link {
-  color: #61dafb;
+input:focus {
+  border-color: #38bdf8; /* Blue Glow */
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Neon Blue Button */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #38bdf8;
+  color: #0f172a;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #7dd3fc;
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
+}
+
+button:disabled {
+  background-color: #475569;
+  cursor: not-allowed;
+}
+
+h1, h2, h3 {
+  color: #f8fafc;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: #334155;
+  margin: 40px 0;
 }
